@@ -1,3 +1,4 @@
-﻿int Name = 1;
-string name = 'ra';
-Console.WriteLine(Name);
+﻿int a = 5;
+int b = 10;
+int sum = a + b;
+Console.WriteLine($"The sum of {a} and {b} is {sum}");
